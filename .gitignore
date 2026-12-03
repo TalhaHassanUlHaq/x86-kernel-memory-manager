@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+artifacts/
+cache/
+objs/
+*.o
+*.elf
+*.img
+.env
+.env.*
+*.zip
+.DS_Store
+

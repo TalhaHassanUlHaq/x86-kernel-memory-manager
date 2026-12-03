@@ -1,0 +1,651 @@
+Archive member included to satisfy reference by file (symbol)
+
+libc/libc.a(string.o)         objs/shell.o (strlen)
+libc/libc.a(stdio.o)          init/init.o (printk)
+libc/libc.a(vsprintf.o)       libc/libc.a(stdio.o) (vsnprintf)
+
+Discarded input sections
+
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .group         0x0000000000000000        0xc init/init.o
+ .eh_frame      0x0000000000000000       0xb8 init/init.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 init/init.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .group         0x0000000000000000        0xc mm/mm.o
+ .eh_frame      0x0000000000000000      0xfd0 mm/mm.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 mm/mm.o
+ .debug_macro   0x0000000000000000      0x844 mm/mm.o
+ .debug_macro   0x0000000000000000       0x16 mm/mm.o
+ .debug_macro   0x0000000000000000       0x88 mm/mm.o
+ .debug_macro   0x0000000000000000       0x22 mm/mm.o
+ .debug_macro   0x0000000000000000       0x22 mm/mm.o
+ .debug_macro   0x0000000000000000       0x52 mm/mm.o
+ .debug_macro   0x0000000000000000       0x76 mm/mm.o
+ .debug_macro   0x0000000000000000       0x8e mm/mm.o
+ .debug_macro   0x0000000000000000       0x22 mm/mm.o
+ .debug_macro   0x0000000000000000       0x28 mm/mm.o
+ .debug_macro   0x0000000000000000       0x16 mm/mm.o
+ .debug_macro   0x0000000000000000       0x4c mm/mm.o
+ .debug_macro   0x0000000000000000       0x40 mm/mm.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .group         0x0000000000000000        0xc driver/driver.o
+ .eh_frame      0x0000000000000000      0x250 driver/driver.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 driver/driver.o
+ .debug_macro   0x0000000000000000      0x844 driver/driver.o
+ .debug_macro   0x0000000000000000       0x88 driver/driver.o
+ .debug_macro   0x0000000000000000       0x22 driver/driver.o
+ .debug_macro   0x0000000000000000       0x16 driver/driver.o
+ .debug_macro   0x0000000000000000       0x52 driver/driver.o
+ .debug_macro   0x0000000000000000       0x3b driver/driver.o
+ .debug_macro   0x0000000000000000       0x22 driver/driver.o
+ .debug_macro   0x0000000000000000       0x16 driver/driver.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 objs/interrupts.o
+ .eh_frame      0x0000000000000000       0xf8 objs/interrupts.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 objs/shell.o
+ .eh_frame      0x0000000000000000       0x5c objs/shell.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 objs/tty.o
+ .eh_frame      0x0000000000000000      0x224 objs/tty.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 objs/idt.o
+ .eh_frame      0x0000000000000000       0x78 objs/idt.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 objs/vga.o
+ .eh_frame      0x0000000000000000       0xd8 objs/vga.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 objs/keyboard.o
+ .eh_frame      0x0000000000000000      0x3fc objs/keyboard.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 objs/gdt.o
+ .eh_frame      0x0000000000000000       0x78 objs/gdt.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 objs/syscall.o
+ .eh_frame      0x0000000000000000       0xcc objs/syscall.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .group         0x0000000000000000        0xc tests/tests.o
+ .eh_frame      0x0000000000000000      0x664 tests/tests.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 tests/tests.o
+ .debug_macro   0x0000000000000000      0x844 tests/tests.o
+ .debug_macro   0x0000000000000000       0x16 tests/tests.o
+ .debug_macro   0x0000000000000000       0x88 tests/tests.o
+ .debug_macro   0x0000000000000000       0x22 tests/tests.o
+ .debug_macro   0x0000000000000000       0x22 tests/tests.o
+ .debug_macro   0x0000000000000000       0x3b tests/tests.o
+ .debug_macro   0x0000000000000000       0x16 tests/tests.o
+ .debug_macro   0x0000000000000000       0x28 tests/tests.o
+ .debug_macro   0x0000000000000000       0x52 tests/tests.o
+ .debug_macro   0x0000000000000000       0x76 tests/tests.o
+ .debug_macro   0x0000000000000000       0x8e tests/tests.o
+ .debug_macro   0x0000000000000000       0x22 tests/tests.o
+ .debug_macro   0x0000000000000000       0x4c tests/tests.o
+ .debug_macro   0x0000000000000000      0x1e3 tests/tests.o
+ .group         0x0000000000000000        0xc libc/libc.a(string.o)
+ .group         0x0000000000000000        0xc libc/libc.a(string.o)
+ .group         0x0000000000000000        0xc libc/libc.a(string.o)
+ .group         0x0000000000000000        0xc libc/libc.a(string.o)
+ .group         0x0000000000000000        0xc libc/libc.a(string.o)
+ .debug_macro   0x0000000000000000      0x844 libc/libc.a(string.o)
+ .debug_macro   0x0000000000000000       0x16 libc/libc.a(string.o)
+ .debug_macro   0x0000000000000000       0x88 libc/libc.a(string.o)
+ .debug_macro   0x0000000000000000       0x16 libc/libc.a(string.o)
+ .debug_macro   0x0000000000000000       0x22 libc/libc.a(string.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 libc/libc.a(string.o)
+ .eh_frame      0x0000000000000000      0x198 libc/libc.a(string.o)
+ .group         0x0000000000000000        0xc libc/libc.a(stdio.o)
+ .group         0x0000000000000000        0xc libc/libc.a(stdio.o)
+ .group         0x0000000000000000        0xc libc/libc.a(stdio.o)
+ .group         0x0000000000000000        0xc libc/libc.a(stdio.o)
+ .group         0x0000000000000000        0xc libc/libc.a(stdio.o)
+ .group         0x0000000000000000        0xc libc/libc.a(stdio.o)
+ .group         0x0000000000000000        0xc libc/libc.a(stdio.o)
+ .debug_macro   0x0000000000000000      0x844 libc/libc.a(stdio.o)
+ .debug_macro   0x0000000000000000       0x16 libc/libc.a(stdio.o)
+ .debug_macro   0x0000000000000000       0x22 libc/libc.a(stdio.o)
+ .debug_macro   0x0000000000000000       0x88 libc/libc.a(stdio.o)
+ .debug_macro   0x0000000000000000       0x16 libc/libc.a(stdio.o)
+ .debug_macro   0x0000000000000000       0x3a libc/libc.a(stdio.o)
+ .debug_macro   0x0000000000000000       0x34 libc/libc.a(stdio.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 libc/libc.a(stdio.o)
+ .eh_frame      0x0000000000000000       0x78 libc/libc.a(stdio.o)
+ .group         0x0000000000000000        0xc libc/libc.a(vsprintf.o)
+ .group         0x0000000000000000        0xc libc/libc.a(vsprintf.o)
+ .group         0x0000000000000000        0xc libc/libc.a(vsprintf.o)
+ .group         0x0000000000000000        0xc libc/libc.a(vsprintf.o)
+ .group         0x0000000000000000        0xc libc/libc.a(vsprintf.o)
+ .debug_macro   0x0000000000000000      0x844 libc/libc.a(vsprintf.o)
+ .debug_macro   0x0000000000000000       0x16 libc/libc.a(vsprintf.o)
+ .debug_macro   0x0000000000000000       0x22 libc/libc.a(vsprintf.o)
+ .debug_macro   0x0000000000000000       0x16 libc/libc.a(vsprintf.o)
+ .debug_macro   0x0000000000000000       0x88 libc/libc.a(vsprintf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 libc/libc.a(vsprintf.o)
+ .eh_frame      0x0000000000000000       0xfc libc/libc.a(vsprintf.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+                0x00000000c0100000                . = 0xc0100000
+                0x00000000c0100000                kernel_start = .
+                0x00000000c0100100                . = (. + 0x100)
+                0x00000000c0100100                kcode_start = .
+
+.text           0x00000000c0100100     0xa8d5
+ *(.text)
+ .text          0x00000000c0100100      0x357 init/init.o
+                0x00000000c0100100                kmain
+ .text          0x00000000c0100457     0x24ff mm/mm.o
+                0x00000000c010098c                kheap_init
+                0x00000000c0100acf                kmalloc
+                0x00000000c0100dcb                kfree
+                0x00000000c0100f84                krealloc
+                0x00000000c01010a0                get_kernel_heap
+                0x00000000c01010aa                free
+                0x00000000c01014f8                kmm_init
+                0x00000000c01016a3                kmm_setup_memory_region
+                0x00000000c01017c1                kmm_frame_alloc
+                0x00000000c01018a0                kmm_frame_free
+                0x00000000c01018e1                kmm_get_total_frames
+                0x00000000c01018eb                kmm_get_used_frames
+                0x00000000c0101901                vmm_get_kerneldir
+                0x00000000c010190b                vmm_get_current_pagedir
+                0x00000000c010194d                vmm_create_address_space
+                0x00000000c01019b1                vmm_switch_pagedir
+                0x00000000c01019f5                vmm_create_pt
+                0x00000000c0101ac4                vmm_map_page
+                0x00000000c0101b76                vmm_get_phys_frame
+                0x00000000c0101e56                _vmm_page_fault_handler
+                0x00000000c0102070                vmm_init
+                0x00000000c0102111                vmm_page_alloc
+                0x00000000c0102173                vmm_page_free
+                0x00000000c01021ba                vmm_alloc_single_page
+                0x00000000c010221d                vmm_rollback_region
+                0x00000000c010229f                vmm_alloc_region
+                0x00000000c0102532                vmm_free_region
+                0x00000000c01026b5                vmm_clone_pagetable
+                0x00000000c0102892                vmm_clone_pagedir
+ .text          0x00000000c0102956      0x3d9 driver/driver.o
+                0x00000000c0102992                serial_init
+                0x00000000c0102a77                serial_putc
+                0x00000000c0102ab3                serial_puts
+                0x00000000c0102ade                serial_getc
+                0x00000000c0102c5d                pic_init
+                0x00000000c0102cff                pic_send_eoi
+ .text          0x00000000c0102d2f       0xff objs/interrupts.o
+                0x00000000c0102d56                setup_x86_interrutps
+                0x00000000c0102d8b                register_interrupt_handler
+                0x00000000c0102da8                unregister_interrupt_handler
+                0x00000000c0102dc6                get_interrupt_handler
+                0x00000000c0102ddf                interrupt_dispatch
+ .text          0x00000000c0102e2e      0x72b objs/shell.o
+                0x00000000c0102e2e                run_cmd
+                0x00000000c01034f0                shell
+ .text          0x00000000c0103559      0x63b objs/tty.o
+                0x00000000c0103559                tty_init
+                0x00000000c010356c                terminal_getc
+                0x00000000c0103594                terminal_read
+                0x00000000c01035f9                terminal_stdin_init
+                0x00000000c0103607                terminal_move_cursor
+                0x00000000c0103669                terminal_clear_scr
+                0x00000000c010370f                terminal_clear_log
+                0x00000000c01037b5                terminal_setcolor
+                0x00000000c01037cd                terminal_get_colour
+                0x00000000c01037d9                terminal_settext_color
+                0x00000000c0103811                terminal_setbg_color
+                0x00000000c0103849                terminal_reset_color
+                0x00000000c0103870                terminal_stdout_init
+                0x00000000c01038b3                terminal_putc
+                0x00000000c0103b27                terminal_write
+                0x00000000c0103b6e                terminal_writestring
+ .text          0x00000000c0103b94      0x57f objs/idt.o
+                0x00000000c0103be2                idt_init
+                0x00000000c0104109                get_idt_ptr
+ .text          0x00000000c0104113      0x126 objs/vga.o
+                0x00000000c0104132                vga_entry_color
+                0x00000000c0104144                vga_entry
+                0x00000000c0104165                vga_move_cursor_to
+                0x00000000c01041e0                vga_putentry_at
+                0x00000000c010422f                vga_get_screen_buffer
+ .text          0x00000000c0104239       0x25 objs/load_descriptors.o
+                0x00000000c0104239                load_gdt
+                0x00000000c0104256                load_idt
+ .text          0x00000000c010425e      0x944 objs/keyboard.o
+                0x00000000c0104789                kbd_init
+                0x00000000c0104829                kbd_get_lastscancode
+                0x00000000c0104835                kbd_get_lastkey
+                0x00000000c010485d                kbd_getlastkey_buf
+                0x00000000c0104870                kbd_clear_lastkey
+                0x00000000c010487d                kbd_keycode_to_ascii
+                0x00000000c01049b0                kbd_get_numlock
+                0x00000000c01049bc                kbd_get_capslock
+                0x00000000c01049c8                kbd_get_scrolllock
+                0x00000000c01049d4                kbd_get_shift
+                0x00000000c01049e0                kbd_get_ctrl
+                0x00000000c01049ec                kbd_get_alt
+                0x00000000c01049f8                kbd_ignore_resend
+                0x00000000c0104a05                kbd_should_resend
+                0x00000000c0104a11                kbd_set_leds
+                0x00000000c0104a95                kbd_self_test
+                0x00000000c0104ac1                kbd_bat_result
+                0x00000000c0104acd                kbd_diag_result
+                0x00000000c0104ad9                kbd_is_enabled
+                0x00000000c0104ae5                kbd_setstate
+ .text          0x00000000c0104ba2      0x191 objs/isr.o
+                0x00000000c0104ba2                isr0
+                0x00000000c0104bab                isr1
+                0x00000000c0104bb4                isr2
+                0x00000000c0104bbd                isr3
+                0x00000000c0104bc6                isr4
+                0x00000000c0104bcf                isr5
+                0x00000000c0104bd8                isr6
+                0x00000000c0104be1                isr7
+                0x00000000c0104bea                isr8
+                0x00000000c0104bf1                isr9
+                0x00000000c0104bfa                isr10
+                0x00000000c0104c01                isr11
+                0x00000000c0104c08                isr12
+                0x00000000c0104c0f                isr13
+                0x00000000c0104c16                isr14
+                0x00000000c0104c1d                isr15
+                0x00000000c0104c26                isr16
+                0x00000000c0104c2f                isr17
+                0x00000000c0104c36                isr18
+                0x00000000c0104c3f                isr19
+                0x00000000c0104c48                isr20
+                0x00000000c0104c51                isr21
+                0x00000000c0104c58                isr22
+                0x00000000c0104c61                isr23
+                0x00000000c0104c6a                isr24
+                0x00000000c0104c73                isr25
+                0x00000000c0104c7c                isr26
+                0x00000000c0104c85                isr27
+                0x00000000c0104c8e                isr28
+                0x00000000c0104c94                isr29
+                0x00000000c0104c9a                isr30
+                0x00000000c0104ca0                isr31
+                0x00000000c0104ca6                isr32
+                0x00000000c0104cac                isr33
+                0x00000000c0104cb2                isr34
+                0x00000000c0104cb8                isr35
+                0x00000000c0104cbe                isr36
+                0x00000000c0104cc4                isr37
+                0x00000000c0104cca                isr38
+                0x00000000c0104cd0                isr39
+                0x00000000c0104cd6                isr40
+                0x00000000c0104cdc                isr41
+                0x00000000c0104ce2                isr42
+                0x00000000c0104ce8                isr43
+                0x00000000c0104cee                isr44
+                0x00000000c0104cf4                isr45
+                0x00000000c0104cfa                isr46
+                0x00000000c0104d00                isr47
+                0x00000000c0104d06                isr128
+ .text          0x00000000c0104d33      0x135 objs/gdt.o
+                0x00000000c0104d33                create_gdt_entry
+                0x00000000c0104db0                gdt_init_flat_protected
+                0x00000000c0104e5e                get_gdt_ptr
+ .text          0x00000000c0104e68      0x113 objs/syscall.o
+                0x00000000c0104e6f                write
+                0x00000000c0104e90                read
+                0x00000000c0104eb1                syscall_init
+ .text          0x00000000c0104f7b     0x49f6 tests/tests.o
+                0x00000000c0104f81                test_kheap_init
+                0x00000000c0104f9f                test_kheap_alloc_small
+                0x00000000c0104fef                test_kheap_alloc_exact
+                0x00000000c010503f                test_kheap_split
+                0x00000000c010508f                test_kheap_free_reuse
+                0x00000000c0105105                test_kheap_coalesce
+                0x00000000c010519d                test_kheap_double_free
+                0x00000000c01051ed                test_kheap_invalid_free
+                0x00000000c0105227                test_kheap_realloc_shrink
+                0x00000000c0105295                test_kheap_realloc_expand
+                0x00000000c010532b                test_kheap_realloc_null
+                0x00000000c0105380                test_kheap_realloc_zero
+                0x00000000c01053db                test_kheap_oom
+                0x00000000c0105485                test_kheap_stress_pattern
+                0x00000000c0105675                test_kmm_init_total
+                0x00000000c01057da                test_kmm_reserved_regions
+                0x00000000c01059a9                test_kmm_alloc_all
+                0x00000000c0105c17                test_kmm_alloc_alignment
+                0x00000000c0105d45                test_kmm_reuse_freed
+                0x00000000c0105f29                test_kmm_double_free
+                0x00000000c0106070                test_kmm_consistency
+                0x00000000c0106317                test_kmm_pattern_alloc_free
+                0x00000000c0106455                test_kmm_oom
+                0x00000000c0106600                test_kmm_free_invalid
+                0x00000000c010672f                test_vmm_init
+                0x00000000c010683b                test_vmm_get_kerneldir
+                0x00000000c010689a                test_vmm_get_current_pagedir
+                0x00000000c010691b                test_vmm_create_address_space
+                0x00000000c0106a7e                test_vmm_switch_pagedir
+                0x00000000c0106de3                test_vmm_create_pt
+                0x00000000c010714e                test_vmm_map_page_basic
+                0x00000000c01076da                test_vmm_page_alloc
+                0x00000000c0107945                test_vmm_page_free
+                0x00000000c0107ad0                test_vmm_alloc_region
+                0x00000000c0108130                test_vmm_free_region
+                0x00000000c01086a0                test_vmm_get_phys_frame
+                0x00000000c01088d7                test_vmm_double_mapping
+                0x00000000c0108a4b                test_vmm_clone_pagetable
+                0x00000000c01090fc                test_vmm_clone_pagedir
+                0x00000000c0109851                start_tests
+                0x00000000c01098e2                read_command
+                0x00000000c010994d                send_msg
+ .text          0x00000000c0109971      0x5e7 libc/libc.a(string.o)
+                0x00000000c0109971                strlen
+                0x00000000c0109998                memset
+                0x00000000c01099cb                strcmp
+                0x00000000c0109a0a                memcpy
+                0x00000000c0109a4b                memcmp
+                0x00000000c0109ab3                strcpy
+                0x00000000c0109aed                strncpy
+                0x00000000c0109b4a                strchr
+                0x00000000c0109b76                strtok
+                0x00000000c0109c28                strtol
+                0x00000000c0109df0                strtok_r
+                0x00000000c0109f0e                strcat
+ .text          0x00000000c0109f58       0xc1 libc/libc.a(stdio.o)
+                0x00000000c0109f58                printf
+                0x00000000c0109fa0                printk
+                0x00000000c0109fe4                getline
+ .text          0x00000000c010a019      0x9bc libc/libc.a(vsprintf.o)
+                0x00000000c010a529                vsnprintf
+                0x00000000c010a9d5                kcode_end = .
+                0x00000000c010a9d5                krodata_start = .
+
+.iplt           0x00000000c010a9d5        0x0
+ .iplt          0x00000000c010a9d5        0x0 init/init.o
+
+.rodata         0x00000000c010a9e0     0x1300
+ *(.rodata)
+ .rodata        0x00000000c010a9e0      0x246 init/init.o
+ *fill*         0x00000000c010ac26        0x2 
+ .rodata        0x00000000c010ac28      0x346 mm/mm.o
+ *fill*         0x00000000c010af6e        0x2 
+ .rodata        0x00000000c010af70       0x6e driver/driver.o
+ *fill*         0x00000000c010afde        0x2 
+ .rodata        0x00000000c010afe0      0x327 objs/shell.o
+ *fill*         0x00000000c010b307       0x19 
+ .rodata        0x00000000c010b320      0x36b objs/keyboard.o
+ .rodata        0x00000000c010b68b       0x28 objs/syscall.o
+ *fill*         0x00000000c010b6b3        0x1 
+ .rodata        0x00000000c010b6b4      0x557 tests/tests.o
+ *fill*         0x00000000c010bc0b        0x1 
+ .rodata        0x00000000c010bc0c       0xd4 libc/libc.a(vsprintf.o)
+ *(.rodata.*)
+                0x00000000c010bce0                krodata_end = .
+                0x00000000c010bce0                kdata_start = .
+
+.rel.dyn        0x00000000c010bce0        0x0
+ .rel.got       0x00000000c010bce0        0x0 init/init.o
+ .rel.iplt      0x00000000c010bce0        0x0 init/init.o
+ .rel.text      0x00000000c010bce0        0x0 init/init.o
+
+.data           0x00000000c010bce0      0x180
+ *(.data)
+ .data          0x00000000c010bce0        0x0 init/init.o
+ .data          0x00000000c010bce0        0x0 mm/mm.o
+ .data          0x00000000c010bce0        0x0 driver/driver.o
+ .data          0x00000000c010bce0        0x0 objs/interrupts.o
+ .data          0x00000000c010bce0        0x0 objs/shell.o
+ .data          0x00000000c010bce0        0x0 objs/tty.o
+ .data          0x00000000c010bce0        0x0 objs/idt.o
+ .data          0x00000000c010bce0        0x4 objs/vga.o
+ .data          0x00000000c010bce4        0x0 objs/load_descriptors.o
+ .data          0x00000000c010bce4        0x0 objs/keyboard.o
+ .data          0x00000000c010bce4        0x0 objs/isr.o
+ .data          0x00000000c010bce4        0x0 objs/gdt.o
+ .data          0x00000000c010bce4       0x10 objs/syscall.o
+ *fill*         0x00000000c010bcf4        0xc 
+ .data          0x00000000c010bd00      0x160 tests/tests.o
+ .data          0x00000000c010be60        0x0 libc/libc.a(string.o)
+ .data          0x00000000c010be60        0x0 libc/libc.a(stdio.o)
+ .data          0x00000000c010be60        0x0 libc/libc.a(vsprintf.o)
+                0x00000000c010be60                kdata_end = .
+                0x00000000c010be60                kbss_start = .
+
+.got            0x00000000c010be60        0x0
+ .got           0x00000000c010be60        0x0 init/init.o
+
+.got.plt        0x00000000c010be60        0x0
+ .got.plt       0x00000000c010be60        0x0 init/init.o
+
+.igot.plt       0x00000000c010be60        0x0
+ .igot.plt      0x00000000c010be60        0x0 init/init.o
+
+.bss            0x00000000c010be60     0x1f24
+ *(.bss)
+ .bss           0x00000000c010be60        0x0 init/init.o
+ .bss           0x00000000c010be60       0xd0 mm/mm.o
+                0x00000000c010be60                kernel_heap
+ .bss           0x00000000c010bf30        0x1 driver/driver.o
+ *fill*         0x00000000c010bf31        0xf 
+ .bss           0x00000000c010bf40      0x400 objs/interrupts.o
+ .bss           0x00000000c010c340        0x0 objs/shell.o
+ .bss           0x00000000c010c340        0xc objs/tty.o
+ *fill*         0x00000000c010c34c       0x14 
+ .bss           0x00000000c010c360      0x806 objs/idt.o
+                0x00000000c010c360                idt
+                0x00000000c010cb60                idt_ptr
+ .bss           0x00000000c010cb66        0x0 objs/vga.o
+ .bss           0x00000000c010cb66        0x0 objs/load_descriptors.o
+ *fill*         0x00000000c010cb66       0x1a 
+ .bss           0x00000000c010cb80      0x129 objs/keyboard.o
+ .bss           0x00000000c010cca9        0x0 objs/isr.o
+ *fill*         0x00000000c010cca9       0x17 
+ .bss           0x00000000c010ccc0       0x2e objs/gdt.o
+ .bss           0x00000000c010ccee        0x0 objs/syscall.o
+ *fill*         0x00000000c010ccee       0x12 
+ .bss           0x00000000c010cd00     0x1080 tests/tests.o
+ .bss           0x00000000c010dd80        0x4 libc/libc.a(string.o)
+ .bss           0x00000000c010dd84        0x0 libc/libc.a(stdio.o)
+ .bss           0x00000000c010dd84        0x0 libc/libc.a(vsprintf.o)
+                0x00000000c010dd84                kbss_end = .
+
+/DISCARD/
+ *(.eh_frame .note.GNU-stack)
+                0x00000000c010dd84                kernel_end = .
+LOAD init/init.o
+LOAD mm/mm.o
+LOAD driver/driver.o
+LOAD objs/interrupts.o
+LOAD objs/shell.o
+LOAD objs/tty.o
+LOAD objs/idt.o
+LOAD objs/vga.o
+LOAD objs/load_descriptors.o
+LOAD objs/keyboard.o
+LOAD objs/isr.o
+LOAD objs/gdt.o
+LOAD objs/syscall.o
+LOAD tests/tests.o
+LOAD libc/libc.a
+OUTPUT(kernel.elf elf32-i386)
+
+.comment        0x0000000000000000       0x2d
+ .comment       0x0000000000000000       0x2d init/init.o
+                                         0x2e (size before relaxing)
+ .comment       0x000000000000002d       0x8a mm/mm.o
+ .comment       0x000000000000002d       0x5c driver/driver.o
+ .comment       0x000000000000002d       0x2e objs/interrupts.o
+ .comment       0x000000000000002d       0x2e objs/shell.o
+ .comment       0x000000000000002d       0x2e objs/tty.o
+ .comment       0x000000000000002d       0x2e objs/idt.o
+ .comment       0x000000000000002d       0x2e objs/vga.o
+ .comment       0x000000000000002d       0x2e objs/keyboard.o
+ .comment       0x000000000000002d       0x2e objs/gdt.o
+ .comment       0x000000000000002d       0x2e objs/syscall.o
+ .comment       0x000000000000002d      0x1cc tests/tests.o
+ .comment       0x000000000000002d       0x2e libc/libc.a(string.o)
+ .comment       0x000000000000002d       0x2e libc/libc.a(stdio.o)
+ .comment       0x000000000000002d       0x2e libc/libc.a(vsprintf.o)
+
+.debug_aranges  0x0000000000000000      0x230
+ .debug_aranges
+                0x0000000000000000       0x20 init/init.o
+ .debug_aranges
+                0x0000000000000020       0x60 mm/mm.o
+ .debug_aranges
+                0x0000000000000080       0x40 driver/driver.o
+ .debug_aranges
+                0x00000000000000c0      0x110 tests/tests.o
+ .debug_aranges
+                0x00000000000001d0       0x20 libc/libc.a(string.o)
+ .debug_aranges
+                0x00000000000001f0       0x20 libc/libc.a(stdio.o)
+ .debug_aranges
+                0x0000000000000210       0x20 libc/libc.a(vsprintf.o)
+
+.debug_info     0x0000000000000000     0x64f0
+ .debug_info    0x0000000000000000      0x321 init/init.o
+ .debug_info    0x0000000000000321     0x2bfc mm/mm.o
+ .debug_info    0x0000000000002f1d      0x591 driver/driver.o
+ .debug_info    0x00000000000034ae     0x2457 tests/tests.o
+ .debug_info    0x0000000000005905      0x53b libc/libc.a(string.o)
+ .debug_info    0x0000000000005e40      0x201 libc/libc.a(stdio.o)
+ .debug_info    0x0000000000006041      0x4af libc/libc.a(vsprintf.o)
+
+.debug_abbrev   0x0000000000000000     0x17ac
+ .debug_abbrev  0x0000000000000000      0x184 init/init.o
+ .debug_abbrev  0x0000000000000184      0x90f mm/mm.o
+ .debug_abbrev  0x0000000000000a93      0x26e driver/driver.o
+ .debug_abbrev  0x0000000000000d01      0x6ee tests/tests.o
+ .debug_abbrev  0x00000000000013ef      0x15e libc/libc.a(string.o)
+ .debug_abbrev  0x000000000000154d      0x11f libc/libc.a(stdio.o)
+ .debug_abbrev  0x000000000000166c      0x140 libc/libc.a(vsprintf.o)
+
+.debug_line     0x0000000000000000     0x46b4
+ .debug_line    0x0000000000000000      0x2a5 init/init.o
+ .debug_line    0x00000000000002a5     0x1574 mm/mm.o
+ .debug_line    0x0000000000001819      0x3a5 driver/driver.o
+ .debug_line    0x0000000000001bbe     0x1e7b tests/tests.o
+ .debug_line    0x0000000000003a39      0x4bd libc/libc.a(string.o)
+ .debug_line    0x0000000000003ef6      0x194 libc/libc.a(stdio.o)
+ .debug_line    0x000000000000408a      0x62a libc/libc.a(vsprintf.o)
+
+.debug_str      0x0000000000000000     0x7188
+ .debug_str     0x0000000000000000     0x514f init/init.o
+                                       0x524b (size before relaxing)
+ .debug_str     0x000000000000514f      0xde9 mm/mm.o
+                                       0xaf86 (size before relaxing)
+ .debug_str     0x0000000000005f38      0x494 driver/driver.o
+                                       0x6fdd (size before relaxing)
+ .debug_str     0x00000000000063cc      0xb50 tests/tests.o
+                                      0x1cd54 (size before relaxing)
+ .debug_str     0x0000000000006f1c       0xaf libc/libc.a(string.o)
+                                       0x2d04 (size before relaxing)
+ .debug_str     0x0000000000006fcb       0x53 libc/libc.a(stdio.o)
+                                       0x3150 (size before relaxing)
+ .debug_str     0x000000000000701e      0x16a libc/libc.a(vsprintf.o)
+                                       0x2e5b (size before relaxing)
+
+.debug_macro    0x0000000000000000     0x1c33
+ .debug_macro   0x0000000000000000      0x100 init/init.o
+ .debug_macro   0x0000000000000100      0x844 init/init.o
+ .debug_macro   0x0000000000000944       0x16 init/init.o
+ .debug_macro   0x000000000000095a       0x88 init/init.o
+ .debug_macro   0x00000000000009e2       0x22 init/init.o
+ .debug_macro   0x0000000000000a04       0x16 init/init.o
+ .debug_macro   0x0000000000000a1a       0x4c init/init.o
+ .debug_macro   0x0000000000000a66       0x40 init/init.o
+ .debug_macro   0x0000000000000aa6       0x22 init/init.o
+ .debug_macro   0x0000000000000ac8      0x160 init/init.o
+ .debug_macro   0x0000000000000c28      0x1e9 init/init.o
+ .debug_macro   0x0000000000000e11       0x88 init/init.o
+ .debug_macro   0x0000000000000e99       0x46 init/init.o
+ .debug_macro   0x0000000000000edf       0x10 init/init.o
+ .debug_macro   0x0000000000000eef       0x52 init/init.o
+ .debug_macro   0x0000000000000f41       0x76 init/init.o
+ .debug_macro   0x0000000000000fb7       0x8e init/init.o
+ .debug_macro   0x0000000000001045       0x22 init/init.o
+ .debug_macro   0x0000000000001067       0x28 init/init.o
+ .debug_macro   0x000000000000108f       0x34 init/init.o
+ .debug_macro   0x00000000000010c3       0x3b init/init.o
+ .debug_macro   0x00000000000010fe       0x76 init/init.o
+ .debug_macro   0x0000000000001174      0x1de mm/mm.o
+ .debug_macro   0x0000000000001352       0x22 mm/mm.o
+ .debug_macro   0x0000000000001374       0x70 mm/mm.o
+ .debug_macro   0x00000000000013e4       0xe8 driver/driver.o
+ .debug_macro   0x00000000000014cc      0x1e3 driver/driver.o
+ .debug_macro   0x00000000000016af       0x3a driver/driver.o
+ .debug_macro   0x00000000000016e9       0x64 driver/driver.o
+ .debug_macro   0x000000000000174d       0x35 driver/driver.o
+ .debug_macro   0x0000000000001782       0xa6 driver/driver.o
+ .debug_macro   0x0000000000001828      0x279 tests/tests.o
+ .debug_macro   0x0000000000001aa1       0x16 tests/tests.o
+ .debug_macro   0x0000000000001ab7       0x10 tests/tests.o
+ .debug_macro   0x0000000000001ac7       0x3f libc/libc.a(string.o)
+ .debug_macro   0x0000000000001b06       0x71 libc/libc.a(stdio.o)
+ .debug_macro   0x0000000000001b77       0xbc libc/libc.a(vsprintf.o)
+
+.debug_ranges   0x0000000000000000       0x78
+ .debug_ranges  0x0000000000000000       0x30 mm/mm.o
+ .debug_ranges  0x0000000000000030       0x48 libc/libc.a(string.o)

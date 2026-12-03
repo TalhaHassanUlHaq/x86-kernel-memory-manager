@@ -1,0 +1,414 @@
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD build/kmain.o
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rel.text
+ *(.rel.text)
+
+.rel.fini
+ *(.rel.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+
+.rel.data.rel.ro
+ *(.rel.data.rel.ro)
+
+.rel.data
+ *(.rel.data)
+
+.rel.tdata
+ *(.rel.tdata)
+
+.rel.tbss
+ *(.rel.tbss)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rel.ifunc
+ *(.rel.ifunc)
+
+.rel.plt
+ *(.rel.plt)
+
+.relr.dyn
+ *(.relr.dyn)
+
+.init
+ *(SORT_NONE(.init))
+
+.plt
+ *(.plt)
+
+.plt.got
+ *(.plt.got)
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x0000000000000000      0x357
+ *(.text .stub)
+ .text          0x0000000000000000      0x357 build/kmain.o
+                0x0000000000000000                kmain
+ *(.gnu.warning)
+
+.fini
+ *(SORT_NONE(.fini))
+
+.rodata         0x0000000000000000      0x246
+ *(.rodata)
+ .rodata        0x0000000000000000      0x246 build/kmain.o
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x0000000000000000       0xb8
+ *(.eh_frame)
+ .eh_frame      0x0000000000000000       0xb8 build/kmain.o
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.eh_frame
+ *(.eh_frame)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.tdata
+ *(.tdata)
+
+.tbss
+ *(.tbss)
+
+.jcr
+ *(.jcr)
+
+.dynamic
+ *(.dynamic)
+
+.got
+ *(.got)
+
+.got.plt
+ *(.got.plt)
+
+.data           0x0000000000000000        0x0
+ *(.data)
+ .data          0x0000000000000000        0x0 build/kmain.o
+
+.data1
+ *(.data1)
+
+.bss            0x0000000000000000        0x0
+ *(.bss)
+ .bss           0x0000000000000000        0x0 build/kmain.o
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x2e
+ *(.comment)
+ .comment       0x0000000000000000       0x2e build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc build/kmain.o
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/kmain.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000       0x20
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x20 build/kmain.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000      0x321
+ *(.debug_info)
+ .debug_info    0x0000000000000000      0x321 build/kmain.o
+
+.debug_abbrev   0x0000000000000000      0x184
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000      0x184 build/kmain.o
+
+.debug_line     0x0000000000000000      0x2a5
+ *(.debug_line)
+ .debug_line    0x0000000000000000      0x2a5 build/kmain.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x0000000000000000     0x524b
+ *(.debug_str)
+ .debug_str     0x0000000000000000     0x524b build/kmain.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro    0x0000000000000000      0x100
+ *(.debug_macro)
+ .debug_macro   0x0000000000000000      0x100 build/kmain.o
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+OUTPUT(init.o elf32-i386)
+
+.debug_macro    0x0000000000000000      0x844
+ .debug_macro   0x0000000000000000      0x844 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x16
+ .debug_macro   0x0000000000000000       0x16 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x88
+ .debug_macro   0x0000000000000000       0x88 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x22
+ .debug_macro   0x0000000000000000       0x22 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x16
+ .debug_macro   0x0000000000000000       0x16 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x4c
+ .debug_macro   0x0000000000000000       0x4c build/kmain.o
+
+.debug_macro    0x0000000000000000       0x40
+ .debug_macro   0x0000000000000000       0x40 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x22
+ .debug_macro   0x0000000000000000       0x22 build/kmain.o
+
+.debug_macro    0x0000000000000000      0x160
+ .debug_macro   0x0000000000000000      0x160 build/kmain.o
+
+.debug_macro    0x0000000000000000      0x1e9
+ .debug_macro   0x0000000000000000      0x1e9 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x88
+ .debug_macro   0x0000000000000000       0x88 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x46
+ .debug_macro   0x0000000000000000       0x46 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x10
+ .debug_macro   0x0000000000000000       0x10 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x52
+ .debug_macro   0x0000000000000000       0x52 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x76
+ .debug_macro   0x0000000000000000       0x76 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x8e
+ .debug_macro   0x0000000000000000       0x8e build/kmain.o
+
+.debug_macro    0x0000000000000000       0x22
+ .debug_macro   0x0000000000000000       0x22 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x28
+ .debug_macro   0x0000000000000000       0x28 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x34
+ .debug_macro   0x0000000000000000       0x34 build/kmain.o
+
+.debug_macro    0x0000000000000000       0x3b
+ .debug_macro   0x0000000000000000       0x3b build/kmain.o
+
+.debug_macro    0x0000000000000000       0x76
+ .debug_macro   0x0000000000000000       0x76 build/kmain.o

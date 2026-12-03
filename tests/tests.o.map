@@ -1,0 +1,615 @@
+
+Discarded input sections
+
+ .group         0x0000000000000000        0xc init/test_kbd.o
+ .debug_macro   0x0000000000000000      0x844 init/test_kbd.o
+ .group         0x0000000000000000        0xc init/test_shell.o
+ .debug_macro   0x0000000000000000      0x844 init/test_shell.o
+ .group         0x0000000000000000        0xc init/test_syscalls.o
+ .debug_macro   0x0000000000000000      0x844 init/test_syscalls.o
+ .group         0x0000000000000000        0xc init/test_tty.o
+ .debug_macro   0x0000000000000000      0x844 init/test_tty.o
+ .group         0x0000000000000000        0xc init/test_vga.o
+ .debug_macro   0x0000000000000000      0x844 init/test_vga.o
+ .group         0x0000000000000000        0xc mm/test_kheap.o
+ .debug_macro   0x0000000000000000      0x844 mm/test_kheap.o
+ .group         0x0000000000000000        0xc mm/test_kmm.o
+ .group         0x0000000000000000        0xc mm/test_kmm.o
+ .group         0x0000000000000000        0xc mm/test_kmm.o
+ .group         0x0000000000000000        0xc mm/test_kmm.o
+ .group         0x0000000000000000        0xc mm/test_kmm.o
+ .group         0x0000000000000000        0xc mm/test_kmm.o
+ .debug_macro   0x0000000000000000      0x844 mm/test_kmm.o
+ .debug_macro   0x0000000000000000       0x22 mm/test_kmm.o
+ .debug_macro   0x0000000000000000       0x16 mm/test_kmm.o
+ .debug_macro   0x0000000000000000       0x88 mm/test_kmm.o
+ .debug_macro   0x0000000000000000       0x16 mm/test_kmm.o
+ .debug_macro   0x0000000000000000       0x22 mm/test_kmm.o
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+ .debug_macro   0x0000000000000000      0x844 mm/test_vmm.o
+ .debug_macro   0x0000000000000000       0x88 mm/test_vmm.o
+ .debug_macro   0x0000000000000000       0x22 mm/test_vmm.o
+ .debug_macro   0x0000000000000000       0x16 mm/test_vmm.o
+ .debug_macro   0x0000000000000000       0x28 mm/test_vmm.o
+ .debug_macro   0x0000000000000000       0x16 mm/test_vmm.o
+ .debug_macro   0x0000000000000000       0x22 mm/test_vmm.o
+ .debug_macro   0x0000000000000000       0x10 mm/test_vmm.o
+ .group         0x0000000000000000        0xc testmain.o
+ .group         0x0000000000000000        0xc testmain.o
+ .group         0x0000000000000000        0xc testmain.o
+ .group         0x0000000000000000        0xc testmain.o
+ .group         0x0000000000000000        0xc testmain.o
+ .group         0x0000000000000000        0xc testmain.o
+ .group         0x0000000000000000        0xc testmain.o
+ .debug_macro   0x0000000000000000      0x844 testmain.o
+ .debug_macro   0x0000000000000000       0x88 testmain.o
+ .debug_macro   0x0000000000000000       0x22 testmain.o
+ .debug_macro   0x0000000000000000       0x16 testmain.o
+ .debug_macro   0x0000000000000000       0x16 testmain.o
+ .debug_macro   0x0000000000000000       0x22 testmain.o
+ .debug_macro   0x0000000000000000       0x16 testmain.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD init/test_interrupts.o
+LOAD init/test_kbd.o
+LOAD init/test_shell.o
+LOAD init/test_syscalls.o
+LOAD init/test_tty.o
+LOAD init/test_vga.o
+LOAD mm/test_kheap.o
+LOAD mm/test_kmm.o
+LOAD mm/test_vmm.o
+LOAD testmain.o
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rel.text
+ *(.rel.text)
+
+.rel.fini
+ *(.rel.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+
+.rel.data.rel.ro
+ *(.rel.data.rel.ro)
+
+.rel.data
+ *(.rel.data)
+
+.rel.tdata
+ *(.rel.tdata)
+
+.rel.tbss
+ *(.rel.tbss)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rel.ifunc
+ *(.rel.ifunc)
+
+.rel.plt
+ *(.rel.plt)
+
+.relr.dyn
+ *(.relr.dyn)
+
+.init
+ *(SORT_NONE(.init))
+
+.plt
+ *(.plt)
+
+.plt.got
+ *(.plt.got)
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x0000000000000000     0x49f6
+ *(.text .stub)
+ .text          0x0000000000000000        0x0 init/test_interrupts.o
+ .text          0x0000000000000000        0x0 init/test_kbd.o
+ .text          0x0000000000000000        0x0 init/test_shell.o
+ .text          0x0000000000000000        0x0 init/test_syscalls.o
+ .text          0x0000000000000000        0x0 init/test_tty.o
+ .text          0x0000000000000000        0x0 init/test_vga.o
+ .text          0x0000000000000000      0x5d4 mm/test_kheap.o
+                0x0000000000000006                test_kheap_init
+                0x0000000000000024                test_kheap_alloc_small
+                0x0000000000000074                test_kheap_alloc_exact
+                0x00000000000000c4                test_kheap_split
+                0x0000000000000114                test_kheap_free_reuse
+                0x000000000000018a                test_kheap_coalesce
+                0x0000000000000222                test_kheap_double_free
+                0x0000000000000272                test_kheap_invalid_free
+                0x00000000000002ac                test_kheap_realloc_shrink
+                0x000000000000031a                test_kheap_realloc_expand
+                0x00000000000003b0                test_kheap_realloc_null
+                0x0000000000000405                test_kheap_realloc_zero
+                0x0000000000000460                test_kheap_oom
+                0x000000000000050a                test_kheap_stress_pattern
+ .text          0x00000000000005d4     0x111f mm/test_kmm.o
+                0x00000000000006fa                test_kmm_init_total
+                0x000000000000085f                test_kmm_reserved_regions
+                0x0000000000000a2e                test_kmm_alloc_all
+                0x0000000000000c9c                test_kmm_alloc_alignment
+                0x0000000000000dca                test_kmm_reuse_freed
+                0x0000000000000fae                test_kmm_double_free
+                0x00000000000010f5                test_kmm_consistency
+                0x000000000000139c                test_kmm_pattern_alloc_free
+                0x00000000000014da                test_kmm_oom
+                0x0000000000001685                test_kmm_free_invalid
+ .text          0x00000000000016f3     0x31e3 mm/test_vmm.o
+                0x00000000000017b4                test_vmm_init
+                0x00000000000018c0                test_vmm_get_kerneldir
+                0x000000000000191f                test_vmm_get_current_pagedir
+                0x00000000000019a0                test_vmm_create_address_space
+                0x0000000000001b03                test_vmm_switch_pagedir
+                0x0000000000001e68                test_vmm_create_pt
+                0x00000000000021d3                test_vmm_map_page_basic
+                0x000000000000275f                test_vmm_page_alloc
+                0x00000000000029ca                test_vmm_page_free
+                0x0000000000002b55                test_vmm_alloc_region
+                0x00000000000031b5                test_vmm_free_region
+                0x0000000000003725                test_vmm_get_phys_frame
+                0x000000000000395c                test_vmm_double_mapping
+                0x0000000000003ad0                test_vmm_clone_pagetable
+                0x0000000000004181                test_vmm_clone_pagedir
+ .text          0x00000000000048d6      0x120 testmain.o
+                0x00000000000048d6                start_tests
+                0x0000000000004967                read_command
+                0x00000000000049d2                send_msg
+ *(.gnu.warning)
+
+.fini
+ *(SORT_NONE(.fini))
+
+.rodata         0x0000000000000000      0x557
+ *(.rodata)
+ .rodata        0x0000000000000000       0x18 mm/test_kheap.o
+ .rodata        0x0000000000000018      0x2c3 mm/test_kmm.o
+ .rodata        0x00000000000002db        0xe mm/test_vmm.o
+ .rodata        0x00000000000002e9      0x26e testmain.o
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x0000000000000000      0x664
+ *(.eh_frame)
+ .eh_frame      0x0000000000000000      0x1f8 mm/test_kheap.o
+ .eh_frame      0x00000000000001f8      0x1b8 mm/test_kmm.o
+ .eh_frame      0x00000000000003b0      0x240 mm/test_vmm.o
+ .eh_frame      0x00000000000005f0       0x74 testmain.o
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.eh_frame
+ *(.eh_frame)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.tdata
+ *(.tdata)
+
+.tbss
+ *(.tbss)
+
+.jcr
+ *(.jcr)
+
+.dynamic
+ *(.dynamic)
+
+.got
+ *(.got)
+
+.got.plt
+ *(.got.plt)
+
+.data           0x0000000000000000      0x160
+ *(.data)
+ .data          0x0000000000000000        0x0 init/test_interrupts.o
+ .data          0x0000000000000000        0x0 init/test_kbd.o
+ .data          0x0000000000000000        0x0 init/test_shell.o
+ .data          0x0000000000000000        0x0 init/test_syscalls.o
+ .data          0x0000000000000000        0x0 init/test_tty.o
+ .data          0x0000000000000000        0x0 init/test_vga.o
+ .data          0x0000000000000000        0x0 mm/test_kheap.o
+ .data          0x0000000000000000        0x1 mm/test_kmm.o
+ .data          0x0000000000000001        0x1 mm/test_vmm.o
+ *fill*         0x0000000000000002       0x1e 
+ .data          0x0000000000000020      0x140 testmain.o
+
+.data1
+ *(.data1)
+
+.bss            0x0000000000000000     0x1080
+ *(.bss)
+ .bss           0x0000000000000000        0x0 init/test_interrupts.o
+ .bss           0x0000000000000000        0x0 init/test_kbd.o
+ .bss           0x0000000000000000        0x0 init/test_shell.o
+ .bss           0x0000000000000000        0x0 init/test_syscalls.o
+ .bss           0x0000000000000000        0x0 init/test_tty.o
+ .bss           0x0000000000000000        0x0 init/test_vga.o
+ .bss           0x0000000000000000     0x1000 mm/test_kheap.o
+ .bss           0x0000000000001000        0x0 mm/test_kmm.o
+ .bss           0x0000000000001000        0x0 mm/test_vmm.o
+ .bss           0x0000000000001000       0x80 testmain.o
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000      0x1cc
+ *(.comment)
+ .comment       0x0000000000000000       0x2e init/test_interrupts.o
+ .comment       0x000000000000002e       0x2e init/test_kbd.o
+ .comment       0x000000000000005c       0x2e init/test_shell.o
+ .comment       0x000000000000008a       0x2e init/test_syscalls.o
+ .comment       0x00000000000000b8       0x2e init/test_tty.o
+ .comment       0x00000000000000e6       0x2e init/test_vga.o
+ .comment       0x0000000000000114       0x2e mm/test_kheap.o
+ .comment       0x0000000000000142       0x2e mm/test_kmm.o
+ .comment       0x0000000000000170       0x2e mm/test_vmm.o
+ .comment       0x000000000000019e       0x2e testmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc init/test_interrupts.o
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 init/test_interrupts.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 init/test_kbd.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 init/test_shell.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 init/test_syscalls.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 init/test_tty.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 init/test_vga.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 mm/test_kheap.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 mm/test_kmm.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 mm/test_vmm.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 testmain.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_kheap.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_kheap.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_kheap.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_kheap.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_kheap.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_kheap.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_kheap.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_kmm.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_kmm.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc mm/test_vmm.o
+
+.group          0x0000000000000000        0xc
+ .group         0x0000000000000000        0xc testmain.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x110
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x18 init/test_interrupts.o
+ .debug_aranges
+                0x0000000000000018       0x18 init/test_kbd.o
+ .debug_aranges
+                0x0000000000000030       0x18 init/test_shell.o
+ .debug_aranges
+                0x0000000000000048       0x18 init/test_syscalls.o
+ .debug_aranges
+                0x0000000000000060       0x18 init/test_tty.o
+ .debug_aranges
+                0x0000000000000078       0x18 init/test_vga.o
+ .debug_aranges
+                0x0000000000000090       0x20 mm/test_kheap.o
+ .debug_aranges
+                0x00000000000000b0       0x20 mm/test_kmm.o
+ .debug_aranges
+                0x00000000000000d0       0x20 mm/test_vmm.o
+ .debug_aranges
+                0x00000000000000f0       0x20 testmain.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000     0x2457
+ *(.debug_info)
+ .debug_info    0x0000000000000000       0x21 init/test_interrupts.o
+ .debug_info    0x0000000000000021       0x21 init/test_kbd.o
+ .debug_info    0x0000000000000042       0x21 init/test_shell.o
+ .debug_info    0x0000000000000063       0x21 init/test_syscalls.o
+ .debug_info    0x0000000000000084       0x21 init/test_tty.o
+ .debug_info    0x00000000000000a5       0x21 init/test_vga.o
+ .debug_info    0x00000000000000c6      0x4fe mm/test_kheap.o
+ .debug_info    0x00000000000005c4      0x82b mm/test_kmm.o
+ .debug_info    0x0000000000000def     0x12e0 mm/test_vmm.o
+ .debug_info    0x00000000000020cf      0x388 testmain.o
+
+.debug_abbrev   0x0000000000000000      0x6ee
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000       0x13 init/test_interrupts.o
+ .debug_abbrev  0x0000000000000013       0x13 init/test_kbd.o
+ .debug_abbrev  0x0000000000000026       0x13 init/test_shell.o
+ .debug_abbrev  0x0000000000000039       0x13 init/test_syscalls.o
+ .debug_abbrev  0x000000000000004c       0x13 init/test_tty.o
+ .debug_abbrev  0x000000000000005f       0x13 init/test_vga.o
+ .debug_abbrev  0x0000000000000072      0x167 mm/test_kheap.o
+ .debug_abbrev  0x00000000000001d9      0x1a9 mm/test_kmm.o
+ .debug_abbrev  0x0000000000000382      0x1df mm/test_vmm.o
+ .debug_abbrev  0x0000000000000561      0x18d testmain.o
+
+.debug_line     0x0000000000000000     0x1e7b
+ *(.debug_line)
+ .debug_line    0x0000000000000000       0x38 init/test_interrupts.o
+ .debug_line    0x0000000000000038       0x31 init/test_kbd.o
+ .debug_line    0x0000000000000069       0x33 init/test_shell.o
+ .debug_line    0x000000000000009c       0x36 init/test_syscalls.o
+ .debug_line    0x00000000000000d2       0x31 init/test_tty.o
+ .debug_line    0x0000000000000103       0x31 init/test_vga.o
+ .debug_line    0x0000000000000134      0x45b mm/test_kheap.o
+ .debug_line    0x000000000000058f      0x4ee mm/test_kmm.o
+ .debug_line    0x0000000000000a7d     0x11a4 mm/test_vmm.o
+ .debug_line    0x0000000000001c21      0x25a testmain.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x0000000000000000    0x1cd54
+ *(.debug_str)
+ .debug_str     0x0000000000000000     0x28dd init/test_interrupts.o
+ .debug_str     0x00000000000028dd     0x28d6 init/test_kbd.o
+ .debug_str     0x00000000000051b3     0x28d8 init/test_shell.o
+ .debug_str     0x0000000000007a8b     0x28db init/test_syscalls.o
+ .debug_str     0x000000000000a366     0x28d6 init/test_tty.o
+ .debug_str     0x000000000000cc3c     0x28d6 init/test_vga.o
+ .debug_str     0x000000000000f512     0x310e mm/test_kheap.o
+ .debug_str     0x0000000000012620     0x3178 mm/test_kmm.o
+ .debug_str     0x0000000000015798     0x3cd3 mm/test_vmm.o
+ .debug_str     0x000000000001946b     0x38e9 testmain.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro    0x0000000000000000      0x279
+ *(.debug_macro)
+ .debug_macro   0x0000000000000000       0x11 init/test_interrupts.o
+ .debug_macro   0x0000000000000011       0x11 init/test_kbd.o
+ .debug_macro   0x0000000000000022       0x11 init/test_shell.o
+ .debug_macro   0x0000000000000033       0x11 init/test_syscalls.o
+ .debug_macro   0x0000000000000044       0x11 init/test_tty.o
+ .debug_macro   0x0000000000000055       0x11 init/test_vga.o
+ .debug_macro   0x0000000000000066       0x74 mm/test_kheap.o
+ .debug_macro   0x00000000000000da       0x6c mm/test_kmm.o
+ .debug_macro   0x0000000000000146       0xaf mm/test_vmm.o
+ .debug_macro   0x00000000000001f5       0x84 testmain.o
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+OUTPUT(tests.o elf32-i386)
+
+.debug_macro    0x0000000000000000      0x844
+ .debug_macro   0x0000000000000000      0x844 init/test_interrupts.o
+
+.debug_macro    0x0000000000000000       0x16
+ .debug_macro   0x0000000000000000       0x16 mm/test_kheap.o
+
+.debug_macro    0x0000000000000000       0x88
+ .debug_macro   0x0000000000000000       0x88 mm/test_kheap.o
+
+.debug_macro    0x0000000000000000       0x22
+ .debug_macro   0x0000000000000000       0x22 mm/test_kheap.o
+
+.debug_macro    0x0000000000000000       0x22
+ .debug_macro   0x0000000000000000       0x22 mm/test_kheap.o
+
+.debug_macro    0x0000000000000000       0x3b
+ .debug_macro   0x0000000000000000       0x3b mm/test_kheap.o
+
+.debug_macro    0x0000000000000000       0x16
+ .debug_macro   0x0000000000000000       0x16 mm/test_kheap.o
+
+.debug_macro    0x0000000000000000       0x16
+ .debug_macro   0x0000000000000000       0x16 mm/test_kheap.o
+
+.debug_macro    0x0000000000000000       0x10
+ .debug_macro   0x0000000000000000       0x10 mm/test_kmm.o
+
+.debug_macro    0x0000000000000000       0x28
+ .debug_macro   0x0000000000000000       0x28 mm/test_kmm.o
+
+.debug_macro    0x0000000000000000       0x52
+ .debug_macro   0x0000000000000000       0x52 mm/test_vmm.o
+
+.debug_macro    0x0000000000000000       0x76
+ .debug_macro   0x0000000000000000       0x76 mm/test_vmm.o
+
+.debug_macro    0x0000000000000000       0x8e
+ .debug_macro   0x0000000000000000       0x8e mm/test_vmm.o
+
+.debug_macro    0x0000000000000000       0x22
+ .debug_macro   0x0000000000000000       0x22 mm/test_vmm.o
+
+.debug_macro    0x0000000000000000       0x4c
+ .debug_macro   0x0000000000000000       0x4c mm/test_vmm.o
+
+.debug_macro    0x0000000000000000      0x1e3
+ .debug_macro   0x0000000000000000      0x1e3 testmain.o
